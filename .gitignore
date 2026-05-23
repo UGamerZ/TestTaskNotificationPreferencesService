@@ -1,0 +1,9 @@
+# dependencies
+/node_modules
+/dist
+
+# env
+.env
+
+# system
+.DS_Store
